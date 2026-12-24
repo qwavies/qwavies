@@ -8,9 +8,9 @@ qwavies@github.com
 Uptime: 3 years
 OS: Arch Linux x86_64
 WM: Hyprland 0.56.1 (Wayland)
-Shell: zsh 5.9.2
+Shell: zsh 5.9.3
 Terminal: wezterm
-Editor: nvim 0.12.4
+Editor: nvim 0.13.0
 Battery: 98%
 ```
 
